@@ -104,8 +104,7 @@ a:hover {
     background-color: var(--bs-gray-100) !important;
 }
 
-/* - Section Padding
---------------------------------------------------------------*/
+
 
 .padding-small {
     padding-top: 2em;
@@ -122,8 +121,7 @@ a:hover {
     padding-bottom: 10em;
 }
 
-/* - Section margin
---------------------------------------------------------------*/
+
 
 .margin-small {
     margin-top: 3em;
